@@ -1,0 +1,25 @@
+{
+  "name": "idle-isekai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Idle Isekai browser prototype",
+  "scripts": {
+    "dev": "node server.js",
+    "screenshot": "node scripts/screenshot.js",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "scan:assets": "node tools/scan-assets.mjs",
+    "scan:assets3d": "node tools/scan-assets-3d.mjs",
+    "build:toon": "node tools/compile-toon-catalog.mjs",
+    "build:village-layout": "node tools/compile-village-layout.mjs",
+    "build:village-matrix": "node tools/compile-village-matrix.mjs",
+    "build:content": "npm run scan:assets3d && npm run build:toon && npm run build:village-layout && npm run build:village-matrix",
+    "e2e:ui": "node tools/e2e-ui-check.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.64"
+  }
+}

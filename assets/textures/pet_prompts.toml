@@ -1,0 +1,109 @@
+# Pet portraits - 30 pet totali
+# Dimensioni 2x (256x256) per qualità migliore su piccole preview
+
+[settings]
+output_dir = "assets/textures/portraits/pets"
+width = 256
+height = 256
+style = "v2"
+
+# === 5 PET BASE ===
+[pet.pip]
+prompt = "cute chibi blue slime creature with golden coin embedded, fantasy pet, simple clean design, transparent background"
+
+[pet.bront]
+prompt = "cute chibi black crow with golden glowing eyes, fantasy pet companion, simple clean design, transparent background"
+
+[pet.tala]
+prompt = "cute chibi white fox with glowing luminous tail, magical fantasy pet, simple clean design, transparent background"
+
+[pet.gronk]
+prompt = "cute chibi gentle brown boar, friendly pack animal, fantasy pet, simple clean design, transparent background"
+
+[pet.mira]
+prompt = "cute chibi purple firefly with geometric light trails, magical fantasy pet, simple clean design, transparent background"
+
+# === BERSERKER PETS ===
+[pet.karn]
+prompt = "fierce chibi gray wolf with runic markings, battle companion, fantasy pet, simple clean design, transparent background"
+
+[pet.zig]
+prompt = "cute chibi tiny red demon with small horns, pocket demon pet, fantasy companion, simple clean design, transparent background"
+
+# === GUARDIAN PETS ===
+[pet.balu]
+prompt = "cute chibi iron armored turtle, defensive fantasy pet, simple clean design, transparent background"
+
+[pet.dorso_reale]
+prompt = "majestic chibi royal turtle with golden shell, epic fantasy pet, simple clean design, transparent background"
+
+# === DUELIST PETS ===
+[pet.fischio]
+prompt = "sleek chibi swift swallow bird with sharp wings, agile fantasy pet, simple clean design, transparent background"
+
+[pet.rasoio]
+prompt = "fierce chibi black cat with sharp claws, duel master pet, fantasy companion, simple clean design, transparent background"
+
+# === ASTRAL HUNTER PETS ===
+[pet.nyx]
+prompt = "cute chibi starlit falcon with cosmic feathers, celestial fantasy pet, simple clean design, transparent background"
+
+[pet.cometa]
+prompt = "cute chibi living comet fragment with fiery tail, cosmic fantasy pet, simple clean design, transparent background"
+
+# === RANGER PETS ===
+[pet.moss]
+prompt = "cute chibi green mossy hedgehog, forest guardian pet, nature fantasy, simple clean design, transparent background"
+
+[pet.liana]
+prompt = "friendly chibi green snake with vine patterns, benevolent nature pet, simple clean design, transparent background"
+
+# === ASSASSIN PETS ===
+[pet.sibilo]
+prompt = "mysterious chibi shadow snake with dark aura, stealth fantasy pet, simple clean design, transparent background"
+
+[pet.vetro_nero]
+prompt = "elegant chibi black bat with perfect form, shadow fantasy pet, simple clean design, transparent background"
+
+# === SAGE PETS ===
+[pet.pelia]
+prompt = "gentle chibi healing deer fawn with glowing antlers, support fantasy pet, simple clean design, transparent background"
+
+[pet.aureo]
+prompt = "wise chibi golden owl with clinical eyes, healer fantasy pet, simple clean design, transparent background"
+
+# === ALCHEMIST PETS ===
+[pet.boll]
+prompt = "cute chibi reactive slime with bubbling chemicals, alchemist pet, fantasy companion, simple clean design, transparent background"
+
+[pet.ampolla]
+prompt = "cute chibi living potion flask with swirling liquids, magical alchemy pet, simple clean design, transparent background"
+
+# === SINGER PETS ===
+[pet.eko]
+prompt = "cute chibi oracle sparrow with mystical aura, prophetic fantasy pet, simple clean design, transparent background"
+
+[pet.coro]
+prompt = "cute chibi tiny spirit choir, multiple small singing spirits, fantasy pet, simple clean design, transparent background"
+
+# === 7 ADVANCED PETS ===
+[pet.rex_rovina]
+prompt = "epic chibi ruined beast rex dinosaur, legendary battle pet, powerful fantasy companion, simple clean design, transparent background"
+
+[pet.tarta_arci]
+prompt = "epic chibi arch-defender turtle with massive golden shell, legendary tank pet, simple clean design, transparent background"
+
+[pet.gatto_sangue]
+prompt = "fierce chibi blood-red cat assassin, first blood hunter pet, dark fantasy, simple clean design, transparent background"
+
+[pet.astro_falco]
+prompt = "majestic chibi cosmic falcon with starry wings, legendary astral pet, simple clean design, transparent background"
+
+[pet.custode_radure]
+prompt = "mystical chibi forest spirit guardian, eternal glade keeper, nature fantasy pet, simple clean design, transparent background"
+
+[pet.serpente_campanile]
+prompt = "mysterious chibi bell tower serpent with ethereal form, legendary shadow pet, simple clean design, transparent background"
+
+[pet.ampolla_destino]
+prompt = "epic chibi destiny flask with swirling fate energies, legendary alchemy pet, magical aura, simple clean design, transparent background"

@@ -1,0 +1,135 @@
+# =============================================================================
+# IDLE ISEKAI TRIALS — .gitignore
+# Only source code, configs, and docs are tracked.
+# Large binary assets, generated images, and secrets stay local.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# SECRETS & ENVIRONMENT
+# -----------------------------------------------------------------------------
+.env
+.env.*
+*.env
+secrets.json
+secrets.toml
+config.local.*
+# HuggingFace / API tokens — never commit these
+hf_token*
+*.key
+*.pem
+
+# -----------------------------------------------------------------------------
+# NODE
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.pnpm-store/
+dist/
+build/
+
+# -----------------------------------------------------------------------------
+# PYTHON
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# -----------------------------------------------------------------------------
+# AI-GENERATED IMAGES (binary, large, reproducible via generate_assets.py)
+# -----------------------------------------------------------------------------
+assets/textures/backgrounds/
+assets/textures/icons/
+assets/textures/portraits/
+assets/textures/sprites/
+assets/textures/test/
+assets/textures/trash/
+# Single generated images committed individually if needed — not whole dirs
+*.generated.png
+*.generated.jpg
+*.generated.webp
+
+# -----------------------------------------------------------------------------
+# THIRD-PARTY ASSET PACKS (Kenney & others — large, licensed separately)
+# -----------------------------------------------------------------------------
+assets/texture avanzate/
+# Keep only the catalog metadata tracked (ASSET_TREE_3D.md, *.toon, *.json)
+
+# -----------------------------------------------------------------------------
+# LARGE BINARY FORMATS
+# -----------------------------------------------------------------------------
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.blend1
+*.obj
+*.mtl
+*.dae
+*.3ds
+*.max
+*.stl
+# Standalone PNGs/JPGs outside tracked dirs are excluded too
+# (exceptions: src/ assets like icons in HTML are fine if small)
+*.psd
+*.ai
+*.xcf
+*.clip
+
+# -----------------------------------------------------------------------------
+# SCREENSHOTS / DEBUG OUTPUTS
+# -----------------------------------------------------------------------------
+docs/screenshots/
+screenshots/
+*.screenshot.png
+
+# -----------------------------------------------------------------------------
+# OS / EDITOR JUNK
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+
+# -----------------------------------------------------------------------------
+# LOGS & TEMP
+# -----------------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# -----------------------------------------------------------------------------
+# PLAYWRIGHT / E2E ARTIFACTS
+# -----------------------------------------------------------------------------
+test-results/
+playwright-report/
+
+# VS Code local workspace settings
+.vscode/mcp.json
+.vscode/settings.json
+.vscode/launch.json

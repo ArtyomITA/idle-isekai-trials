@@ -1,0 +1,19 @@
+[palette]
+ground = "#2a4d34"
+ground_skirt = "#1b2d22"
+road = "#55606d"
+accent = "#c99a3e"
+
+[lighting]
+exposure = 1.14
+hemi_intensity = 0.74
+ambient_intensity = 0.54
+sun_intensity = 1.08
+fill_intensity = 0.44
+rim_intensity = 0.34
+day_tint = "#fff4d8"
+
+[material]
+roughness_bias = 0.86
+metalness_bias = 0.05
+toon_emissive = 0.17

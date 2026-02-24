@@ -1,0 +1,894 @@
+# ============================================================================
+# ASSET PROMPTS - IdleCodex Game
+# ============================================================================
+# Dimensioni gioco: 960x540
+# Stile: 2D anime chibi, kawaii, cel shaded, solid black background
+# Generatore: Pollinations.ai (Flux) + rembg per trasparenza
+# ============================================================================
+
+[meta]
+style_base = "anime style, chibi, kawaii, cel shaded, clean lineart, solid black background, game asset, no text"
+game_width = 960
+game_height = 540
+
+# ============================================================================
+# CATEGORIA 1: ICONE ITEM (per inventario/shop)
+# Dimensione: 64x64 (slot inventario standard)
+# ============================================================================
+
+[icons.consumables]
+width = 64
+height = 64
+style = "anime style game icon, chibi item, simple clean design, solid black background, centered, no text"
+
+    [icons.consumables.potion_small]
+    filename = "icon_potion_small.png"
+    prompt = "anime style game icon, small red healing potion bottle, cute round flask, glowing red liquid, chibi game item, solid black background, simple clean design, no text"
+
+    [icons.consumables.potion_medium]
+    filename = "icon_potion_medium.png"
+    prompt = "anime style game icon, medium red healing potion bottle, round flask with cork, sparkling red liquid, chibi game item, solid black background, simple clean design, no text"
+
+    [icons.consumables.potion_large]
+    filename = "icon_potion_large.png"
+    prompt = "anime style game icon, large red healing potion bottle, big fancy flask, bright glowing red liquid, chibi game item, solid black background, simple clean design, no text"
+
+    [icons.consumables.potion_full]
+    filename = "icon_potion_full.png"
+    prompt = "anime style game icon, golden elixir bottle, legendary healing potion, sparkling rainbow liquid, fancy ornate flask, chibi game item, solid black background, simple clean design, no text"
+
+[icons.ui]
+width = 48
+height = 48
+style = "anime style game icon, simple flat design, solid black background, centered, no text"
+
+    [icons.ui.gold]
+    filename = "icon_gold.png"
+    prompt = "anime style game icon, shiny gold coin, sparkles, fantasy currency, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.exp]
+    filename = "icon_exp.png"
+    prompt = "anime style game icon, purple glowing star, experience points symbol, magical sparkles, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.hp]
+    filename = "icon_hp.png"
+    prompt = "anime style game icon, red heart with sparkles, health symbol, cute kawaii heart, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.atk]
+    filename = "icon_atk.png"
+    prompt = "anime style game icon, crossed swords, attack symbol, silver blades with sparkle, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.crit]
+    filename = "icon_crit.png"
+    prompt = "anime style game icon, orange crosshair target, critical hit symbol, glowing aim marker, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.critdmg]
+    filename = "icon_critdmg.png"
+    prompt = "anime style game icon, explosion burst symbol, critical damage, red and orange impact star, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.lifesteal]
+    filename = "icon_lifesteal.png"
+    prompt = "anime style game icon, vampire fang with blood drop, lifesteal symbol, red and purple glow, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.ascension]
+    filename = "icon_ascension.png"
+    prompt = "anime style game icon, ascending golden wings, rebirth symbol, divine sparkles, chibi style, solid black background, simple clean design, no text"
+
+    [icons.ui.level]
+    filename = "icon_level.png"
+    prompt = "anime style game icon, yellow star badge, level up symbol, shiny golden star, chibi style, solid black background, simple clean design, no text"
+
+# ============================================================================
+# ICONE ARMI - Spade (sword_1 to sword_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.swords]
+width = 64
+height = 64
+style = "anime style game icon, fantasy sword, chibi weapon, solid black background, centered, no text"
+
+    [icons.swords.sword_1]
+    filename = "icon_sword_1.png"
+    prompt = "anime style game icon, simple iron short sword, rusty beginner blade, basic fantasy weapon, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.swords.sword_2]
+    filename = "icon_sword_2.png"
+    prompt = "anime style game icon, forest green sword, leaf-decorated blade, nature fantasy weapon, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.swords.sword_3]
+    filename = "icon_sword_3.png"
+    prompt = "anime style game icon, silver bell sword, elegant blade with chime ornament, fantasy weapon, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.swords.sword_4]
+    filename = "icon_sword_4.png"
+    prompt = "anime style game icon, steel longsword, sharp polished blade, classic fantasy weapon, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.swords.sword_5]
+    filename = "icon_sword_5.png"
+    prompt = "anime style game icon, captain knight sword, ornate golden hilt, noble fantasy blade, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.swords.sword_6]
+    filename = "icon_sword_6.png"
+    prompt = "anime style game icon, glowing rebirth sword, blue magical aura, legendary fantasy blade, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.swords.sword_7]
+    filename = "icon_sword_7.png"
+    prompt = "anime style game icon, broken oath sword, dark purple blade with cracks, cursed fantasy weapon, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.swords.sword_8]
+    filename = "icon_sword_8.png"
+    prompt = "anime style game icon, fury of worlds sword, flaming red and orange blade, epic fantasy weapon, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.swords.sword_9]
+    filename = "icon_sword_9.png"
+    prompt = "anime style game icon, destiny wielder sword, golden divine blade with runes, mythic fantasy weapon, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.swords.sword_10]
+    filename = "icon_sword_10.png"
+    prompt = "anime style game icon, excalibur legendary sword, radiant golden blade with holy light, ultimate fantasy weapon, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# ICONE ARMI - Bastoni (staff_1 to staff_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.staves]
+width = 64
+height = 64
+style = "anime style game icon, fantasy magic staff, chibi weapon, solid black background, centered, no text"
+
+    [icons.staves.staff_1]
+    filename = "icon_staff_1.png"
+    prompt = "anime style game icon, simple wooden staff, ash wood stick, basic mage weapon, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.staves.staff_2]
+    filename = "icon_staff_2.png"
+    prompt = "anime style game icon, firefly staff, glowing yellow orb on top, nature magic wand, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.staves.staff_3]
+    filename = "icon_staff_3.png"
+    prompt = "anime style game icon, first seal scepter, purple rune crystal, mystic mage weapon, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.staves.staff_4]
+    filename = "icon_staff_4.png"
+    prompt = "anime style game icon, living runes staff, glowing blue inscriptions, enchanted mage weapon, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.staves.staff_5]
+    filename = "icon_staff_5.png"
+    prompt = "anime style game icon, sanctuary scepter, white holy crystal, divine mage weapon, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.staves.staff_6]
+    filename = "icon_staff_6.png"
+    prompt = "anime style game icon, crimson memory staff, red glowing gem, legendary mage weapon, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.staves.staff_7]
+    filename = "icon_staff_7.png"
+    prompt = "anime style game icon, thousand diagrams scepter, complex magical circles, arcane mage weapon, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.staves.staff_8]
+    filename = "icon_staff_8.png"
+    prompt = "anime style game icon, black sun staff, dark eclipse orb, shadow mage weapon, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.staves.staff_9]
+    filename = "icon_staff_9.png"
+    prompt = "anime style game icon, void archscepter, swirling galaxy crystal, cosmic mage weapon, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.staves.staff_10]
+    filename = "icon_staff_10.png"
+    prompt = "anime style game icon, ultimate formula staff, rainbow infinity crystal, legendary divine staff, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# ICONE ARMI - Archi (bow_1 to bow_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.bows]
+width = 64
+height = 64
+style = "anime style game icon, fantasy bow, chibi weapon, solid black background, centered, no text"
+
+    [icons.bows.bow_1]
+    filename = "icon_bow_1.png"
+    prompt = "anime style game icon, simple thorn bow, wooden curved bow with thorns, basic ranger weapon, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.bows.bow_2]
+    filename = "icon_bow_2.png"
+    prompt = "anime style game icon, calm hunter bow, elegant wooden longbow, forest ranger weapon, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.bows.bow_3]
+    filename = "icon_bow_3.png"
+    prompt = "anime style game icon, ancient oak bow, dark wood carved bow, nature ranger weapon, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.bows.bow_4]
+    filename = "icon_bow_4.png"
+    prompt = "anime style game icon, short wind bow, sleek curved bow with feathers, swift ranger weapon, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.bows.bow_5]
+    filename = "icon_bow_5.png"
+    prompt = "anime style game icon, lunar pack bow, silver moon crescent bow, mystic ranger weapon, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.bows.bow_6]
+    filename = "icon_bow_6.png"
+    prompt = "anime style game icon, remembered arrow bow, glowing blue ethereal bow, legendary ranger weapon, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.bows.bow_7]
+    filename = "icon_bow_7.png"
+    prompt = "anime style game icon, ten sighs bow, purple mist enchanted bow, epic ranger weapon, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.bows.bow_8]
+    filename = "icon_bow_8.png"
+    prompt = "anime style game icon, astral hunt longbow, starry cosmic bow with constellation, celestial ranger weapon, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.bows.bow_9]
+    filename = "icon_bow_9.png"
+    prompt = "anime style game icon, silent judgment bow, golden divine bow with angel wings, mythic ranger weapon, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.bows.bow_10]
+    filename = "icon_bow_10.png"
+    prompt = "anime style game icon, seventh week bow, rainbow ultimate bow with time crystals, legendary divine bow, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# ICONE ARMATURE - Elmi (helm_1 to helm_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.helmets]
+width = 64
+height = 64
+style = "anime style game icon, fantasy helmet, chibi armor, solid black background, centered, no text"
+
+    [icons.helmets.helm_1]
+    filename = "icon_helm_1.png"
+    prompt = "anime style game icon, simple leather cap, brown beginner helmet, basic armor, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.helmets.helm_2]
+    filename = "icon_helm_2.png"
+    prompt = "anime style game icon, traveler hood, green wanderer cap, light armor, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.helmets.helm_3]
+    filename = "icon_helm_3.png"
+    prompt = "anime style game icon, battle worn helmet, iron warrior helm, scratched armor, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.helmets.helm_4]
+    filename = "icon_helm_4.png"
+    prompt = "anime style game icon, humble steel helmet, polished metal helm, knight armor, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.helmets.helm_5]
+    filename = "icon_helm_5.png"
+    prompt = "anime style game icon, ranger crest helmet, green feathered helm, forest armor, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.helmets.helm_6]
+    filename = "icon_helm_6.png"
+    prompt = "anime style game icon, memory helmet, glowing blue rune helm, magical armor, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.helmets.helm_7]
+    filename = "icon_helm_7.png"
+    prompt = "anime style game icon, commander mask, golden ornate helm with visor, epic armor, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.helmets.helm_8]
+    filename = "icon_helm_8.png"
+    prompt = "anime style game icon, nomad fortress helmet, heavy plated helm with spikes, legendary armor, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.helmets.helm_9]
+    filename = "icon_helm_9.png"
+    prompt = "anime style game icon, cold blood crown, ice crystal helm with horns, mythic armor, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.helmets.helm_10]
+    filename = "icon_helm_10.png"
+    prompt = "anime style game icon, survivor diadem, radiant golden crown with gems, ultimate divine helmet, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# ICONE ARMATURE - Bracciali (bracer_1 to bracer_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.bracers]
+width = 64
+height = 64
+style = "anime style game icon, fantasy bracers, chibi armor, solid black background, centered, no text"
+
+    [icons.bracers.bracer_1]
+    filename = "icon_bracer_1.png"
+    prompt = "anime style game icon, cloth wristbands, simple fabric bracers, basic armor, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.bracers.bracer_2]
+    filename = "icon_bracer_2.png"
+    prompt = "anime style game icon, training wristguards, leather padded bracers, light armor, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.bracers.bracer_3]
+    filename = "icon_bracer_3.png"
+    prompt = "anime style game icon, duel bracers, reinforced leather guards, combat armor, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.bracers.bracer_4]
+    filename = "icon_bracer_4.png"
+    prompt = "anime style game icon, silver wristguards, polished metal bracers, knight armor, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.bracers.bracer_5]
+    filename = "icon_bracer_5.png"
+    prompt = "anime style game icon, predator bracers, spiked leather guards, hunter armor, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.bracers.bracer_6]
+    filename = "icon_bracer_6.png"
+    prompt = "anime style game icon, precision wristguards, glowing blue gem bracers, magical armor, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.bracers.bracer_7]
+    filename = "icon_bracer_7.png"
+    prompt = "anime style game icon, three arrows bracers, bow symbol engraved guards, epic armor, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.bracers.bracer_8]
+    filename = "icon_bracer_8.png"
+    prompt = "anime style game icon, broken rhythm bracers, cracked energy glowing guards, legendary armor, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.bracers.bracer_9]
+    filename = "icon_bracer_9.png"
+    prompt = "anime style game icon, final eye bracers, all-seeing eye symbol guards, mythic armor, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.bracers.bracer_10]
+    filename = "icon_bracer_10.png"
+    prompt = "anime style game icon, perfect strike bracers, golden divine guards with runes, ultimate armor, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# ICONE ARMATURE - Stivali (boot_1 to boot_10)
+# Dimensione: 64x64
+# ============================================================================
+
+[icons.boots]
+width = 64
+height = 64
+style = "anime style game icon, fantasy boots, chibi armor, solid black background, centered, no text"
+
+    [icons.boots.boot_1]
+    filename = "icon_boot_1.png"
+    prompt = "anime style game icon, canvas shoes, simple cloth boots, basic footwear, chibi style, solid black background, no text"
+    tier = 1
+
+    [icons.boots.boot_2]
+    filename = "icon_boot_2.png"
+    prompt = "anime style game icon, path shoes, leather walking boots, traveler footwear, chibi style, solid black background, no text"
+    tier = 2
+
+    [icons.boots.boot_3]
+    filename = "icon_boot_3.png"
+    prompt = "anime style game icon, vagabond boots, worn leather boots, adventurer footwear, chibi style, solid black background, no text"
+    tier = 3
+
+    [icons.boots.boot_4]
+    filename = "icon_boot_4.png"
+    prompt = "anime style game icon, reinforced leather boots, metal plated footwear, knight boots, chibi style, solid black background, no text"
+    tier = 4
+
+    [icons.boots.boot_5]
+    filename = "icon_boot_5.png"
+    prompt = "anime style game icon, long stride boots, sleek speed boots with wings, swift footwear, chibi style, solid black background, no text"
+    tier = 5
+
+    [icons.boots.boot_6]
+    filename = "icon_boot_6.png"
+    prompt = "anime style game icon, low sky boots, floating cloud design boots, magical footwear, chibi style, solid black background, no text"
+    tier = 6
+
+    [icons.boots.boot_7]
+    filename = "icon_boot_7.png"
+    prompt = "anime style game icon, smart escape boots, glowing rune boots, epic footwear, chibi style, solid black background, no text"
+    tier = 7
+
+    [icons.boots.boot_8]
+    filename = "icon_boot_8.png"
+    prompt = "anime style game icon, war dance boots, flame pattern boots, legendary footwear, chibi style, solid black background, no text"
+    tier = 8
+
+    [icons.boots.boot_9]
+    filename = "icon_boot_9.png"
+    prompt = "anime style game icon, stolen time boots, clock gear design boots, mythic footwear, chibi style, solid black background, no text"
+    tier = 9
+
+    [icons.boots.boot_10]
+    filename = "icon_boot_10.png"
+    prompt = "anime style game icon, new world boots, golden divine boots with stars, ultimate footwear, chibi style, solid black background, no text"
+    tier = 10
+
+# ============================================================================
+# CATEGORIA 2: RITRATTI PERSONAGGIO (riquadro ForestScene)
+# Dimensione: 128x128 (si scala a ~70px nel riquadro 240x280)
+# Stile: busto/mezzo busto, espressivo, chibi
+# ============================================================================
+
+[portraits.base_classes]
+width = 128
+height = 128
+style = "anime style character portrait, chibi proportions, upper body, expressive face, solid black background, game art"
+
+    [portraits.base_classes.warrior]
+    filename = "portrait_warrior.png"
+    prompt = "anime style character portrait, chibi warrior hero, male knight with sword, determined expression, silver armor, upper body, solid black background, game art"
+
+    [portraits.base_classes.archer]
+    filename = "portrait_archer.png"
+    prompt = "anime style character portrait, chibi elf archer, female ranger with bow, confident smirk, green cloak, pointy ears, upper body, solid black background, game art"
+
+    [portraits.base_classes.support]
+    filename = "portrait_support.png"
+    prompt = "anime style character portrait, chibi mage healer, female support with staff, kind smile, white robes, magical aura, upper body, solid black background, game art"
+
+[portraits.subclasses]
+width = 128
+height = 128
+style = "anime style character portrait, chibi proportions, upper body, expressive face, solid black background, game art"
+
+    # WARRIOR SUBCLASSES
+    [portraits.subclasses.berserker]
+    filename = "portrait_berserker.png"
+    prompt = "anime style character portrait, chibi berserker warrior, male with wild red hair, fierce rage expression, torn armor, battle scars, upper body, solid black background, game art"
+    parent = "warrior"
+
+    [portraits.subclasses.guardian]
+    filename = "portrait_guardian.png"
+    prompt = "anime style character portrait, chibi guardian knight, male with large shield, protective stance, heavy golden armor, calm expression, upper body, solid black background, game art"
+    parent = "warrior"
+
+    [portraits.subclasses.duelist]
+    filename = "portrait_duelist.png"
+    prompt = "anime style character portrait, chibi duelist swordsman, male with rapier, smug confident smile, elegant light armor, upper body, solid black background, game art"
+    parent = "warrior"
+
+    # ARCHER SUBCLASSES
+    [portraits.subclasses.hunter]
+    filename = "portrait_hunter.png"
+    prompt = "anime style character portrait, chibi astral hunter, female elf with glowing bow, starry eyes, cosmic cloak, mysterious expression, upper body, solid black background, game art"
+    parent = "archer"
+
+    [portraits.subclasses.ranger]
+    filename = "portrait_ranger.png"
+    prompt = "anime style character portrait, chibi forest ranger, female elf with animal companion, nature lover, green outfit, friendly smile, upper body, solid black background, game art"
+    parent = "archer"
+
+    [portraits.subclasses.assassin]
+    filename = "portrait_assassin.png"
+    prompt = "anime style character portrait, chibi assassin sniper, female with dark hood, shadowy face, purple cloak, deadly calm expression, upper body, solid black background, game art"
+    parent = "archer"
+
+    # SUPPORT SUBCLASSES
+    [portraits.subclasses.sage]
+    filename = "portrait_sage.png"
+    prompt = "anime style character portrait, chibi healing sage, elderly male with long beard, wise gentle smile, white robes, glowing hands, upper body, solid black background, game art"
+    parent = "support"
+
+    [portraits.subclasses.alchemist]
+    filename = "portrait_alchemist.png"
+    prompt = "anime style character portrait, chibi war alchemist, female with goggles, excited crazy smile, potion bottles, lab coat, upper body, solid black background, game art"
+    parent = "support"
+
+    [portraits.subclasses.bard]
+    filename = "portrait_bard.png"
+    prompt = "anime style character portrait, chibi destiny bard, male with lute instrument, charming wink, colorful performer outfit, upper body, solid black background, game art"
+    parent = "support"
+
+[portraits.advanced_classes]
+width = 128
+height = 128
+style = "anime style character portrait, chibi proportions, upper body, expressive face, solid black background, game art, epic aura"
+
+    # BERSERKER ADVANCED
+    [portraits.advanced_classes.rabbia]
+    filename = "portrait_rabbia.png"
+    prompt = "anime style character portrait, chibi incarnate rage berserker, male with glowing red eyes, demonic aura, burning muscles, upper body, solid black background, game art"
+    parent = "berserker"
+
+    [portraits.advanced_classes.macellaio]
+    filename = "portrait_macellaio.png"
+    prompt = "anime style character portrait, chibi time butcher, male with blood-stained blade, clock motif armor, cold killer eyes, upper body, solid black background, game art"
+    parent = "berserker"
+
+    # GUARDIAN ADVANCED
+    [portraits.advanced_classes.tartaruga]
+    filename = "portrait_tartaruga.png"
+    prompt = "anime style character portrait, chibi turtle master, male with giant shell shield, patient wise expression, heavy green armor, upper body, solid black background, game art"
+    parent = "guardian"
+
+    [portraits.advanced_classes.sentinella]
+    filename = "portrait_sentinella.png"
+    prompt = "anime style character portrait, chibi sentinel guardian, male with tower shield, vigilant stance, glowing barrier aura, upper body, solid black background, game art"
+    parent = "guardian"
+
+    # DUELIST ADVANCED
+    [portraits.advanced_classes.lama]
+    filename = "portrait_lama.png"
+    prompt = "anime style character portrait, chibi shadowless blade, male with twin swords, vanishing silhouette effect, ninja style, upper body, solid black background, game art"
+    parent = "duelist"
+
+    [portraits.advanced_classes.signore]
+    filename = "portrait_signore.png"
+    prompt = "anime style character portrait, chibi first blood lord, male with bloody sword, noble vampire aesthetic, crimson eyes, upper body, solid black background, game art"
+    parent = "duelist"
+
+    # HUNTER ADVANCED
+    [portraits.advanced_classes.occhio]
+    filename = "portrait_occhio.png"
+    prompt = "anime style character portrait, chibi ten nights eye, female with glowing third eye, night sky cloak, mystic archer, upper body, solid black background, game art"
+    parent = "hunter"
+
+    [portraits.advanced_classes.predatore]
+    filename = "portrait_predatore.png"
+    prompt = "anime style character portrait, chibi comet predator, female with meteor bow, cosmic hunter outfit, fierce predator eyes, upper body, solid black background, game art"
+    parent = "hunter"
+
+    # RANGER ADVANCED
+    [portraits.advanced_classes.custode]
+    filename = "portrait_custode.png"
+    prompt = "anime style character portrait, chibi path keeper, female elf with nature staff, druid crown, serene forest spirit, upper body, solid black background, game art"
+    parent = "ranger"
+
+    [portraits.advanced_classes.corriere]
+    filename = "portrait_corriere.png"
+    prompt = "anime style character portrait, chibi black wind courier, female with speed lines, wind element aura, swift messenger outfit, upper body, solid black background, game art"
+    parent = "ranger"
+
+    # ASSASSIN ADVANCED
+    [portraits.advanced_classes.shadow]
+    filename = "portrait_shadow.png"
+    prompt = "anime style character portrait, chibi shadow sniper, female merging with darkness, glowing purple eyes only visible, stealth master, upper body, solid black background, game art"
+    parent = "assassin"
+
+    [portraits.advanced_classes.giudice]
+    filename = "portrait_giudice.png"
+    prompt = "anime style character portrait, chibi first breath judge, female with execution blade, blindfolded justice, white and black outfit, upper body, solid black background, game art"
+    parent = "assassin"
+
+    # SAGE ADVANCED
+    [portraits.advanced_classes.apostolo]
+    filename = "portrait_apostolo.png"
+    prompt = "anime style character portrait, chibi long life apostle, elderly with divine halo, immortal sage, golden healing aura, upper body, solid black background, game art"
+    parent = "sage"
+
+    [portraits.advanced_classes.medico]
+    filename = "portrait_medico.png"
+    prompt = "anime style character portrait, chibi forbidden field medic, female with plague doctor mask, mysterious healer, dark robes, upper body, solid black background, game art"
+    parent = "sage"
+
+    # ALCHEMIST ADVANCED
+    [portraits.advanced_classes.sintetista]
+    filename = "portrait_sintetista.png"
+    prompt = "anime style character portrait, chibi catastrophe synthesist, female with explosive potions, mad scientist grin, chaotic lab coat, upper body, solid black background, game art"
+    parent = "alchemist"
+
+    [portraits.advanced_classes.trasmutatore]
+    filename = "portrait_trasmutatore.png"
+    prompt = "anime style character portrait, chibi ash transmuter, male with philosopher stone, alchemist circle glowing, transformation magic, upper body, solid black background, game art"
+    parent = "alchemist"
+
+    # BARD ADVANCED
+    [portraits.advanced_classes.archivista]
+    filename = "portrait_archivista.png"
+    prompt = "anime style character portrait, chibi rebirth archivist, female with ancient tome, scholarly glasses, time magic symbols, upper body, solid black background, game art"
+    parent = "bard"
+
+    [portraits.advanced_classes.bardoRe]
+    filename = "portrait_bardoRe.png"
+    prompt = "anime style character portrait, chibi demon king bard, male with dark lyre, charismatic villain smile, demonic crown, upper body, solid black background, game art"
+    parent = "bard"
+
+# ============================================================================
+# CATEGORIA 3: RITRATTI NEMICI (riquadro ForestScene)
+# Dimensione: 128x128 (normali), 160x160 (boss)
+# Stile: minaccioso ma chibi, corrupted/glitched look
+# ============================================================================
+
+[portraits.enemies.common]
+width = 128
+height = 128
+style = "anime style enemy portrait, chibi corrupted creature, glitch effect, menacing but cute, solid black background, game art"
+
+    [portraits.enemies.common.impiegato]
+    filename = "enemy_impiegato.png"
+    prompt = "anime style enemy portrait, chibi corrupted office worker, glitchy suit, red glowing eyes, evil smile, zombie businessman, solid black background, game art"
+    name = "Impiegato Corrotto"
+
+    [portraits.enemies.common.pendolare]
+    filename = "enemy_pendolare.png"
+    prompt = "anime style enemy portrait, chibi corrupted commuter, glitchy casual clothes, headphones with dark aura, tired angry face, solid black background, game art"
+    name = "Pendolare Corrotto"
+
+    [portraits.enemies.common.turista]
+    filename = "enemy_turista.png"
+    prompt = "anime style enemy portrait, chibi corrupted tourist, glitchy hawaiian shirt, evil camera, possessed vacation outfit, solid black background, game art"
+    name = "Turista Corrotto"
+
+    [portraits.enemies.common.cane]
+    filename = "enemy_cane.png"
+    prompt = "anime style enemy portrait, chibi corrupted stray dog, glitchy fur, red glowing eyes, demonic hound, rabid cute dog, solid black background, game art"
+    name = "Cane Randagio Corrotto"
+
+    [portraits.enemies.common.drone]
+    filename = "enemy_drone.png"
+    prompt = "anime style enemy portrait, chibi corrupted rusty drone, glitchy metal, sparking wires, evil robot eye, malfunctioning machine, solid black background, game art"
+    name = "Drone Arrugginito Corrotto"
+
+[portraits.enemies.elite_light]
+width = 128
+height = 128
+style = "anime style enemy portrait, chibi corrupted creature, glitch effect, menacing but cute, solid black background, game art"
+
+    [portraits.enemies.elite_light.vigile]
+    filename = "enemy_vigile.png"
+    prompt = "anime style enemy portrait, chibi corrupted traffic cop, glitchy uniform, red whistle, possessed policeman, solid black background, game art"
+    name = "Vigile Urbano Corrotto"
+
+    [portraits.enemies.elite_light.chef]
+    filename = "enemy_chef.png"
+    prompt = "anime style enemy portrait, chibi corrupted street chef, glitchy apron, evil cooking knife, possessed cook, solid black background, game art"
+    name = "Chef di Strada Corrotto"
+
+    [portraits.enemies.elite_light.orco_operaio]
+    filename = "enemy_orco_operaio.png"
+    prompt = "anime style enemy portrait, chibi corrupted orc worker, glitchy construction helmet, green skin, evil wrench, solid black background, game art"
+    name = "Operaio Orco Corrotto"
+
+    [portraits.enemies.elite_light.studentessa]
+    filename = "enemy_studentessa.png"
+    prompt = "anime style enemy portrait, chibi corrupted elf student girl, glitchy school uniform, pointy ears, evil books floating, solid black background, game art"
+    name = "Studentessa Elfica Corrotta"
+
+    [portraits.enemies.elite_light.influencer]
+    filename = "enemy_influencer.png"
+    prompt = "anime style enemy portrait, chibi cursed influencer, glitchy phone, evil selfie pose, corrupted social media demon, solid black background, game art"
+    name = "Influencer Maledetto"
+
+[portraits.enemies.elite_strong]
+width = 128
+height = 128
+style = "anime style enemy portrait, chibi corrupted creature, glitch effect, menacing, solid black background, game art"
+
+    [portraits.enemies.elite_strong.mercante]
+    filename = "enemy_mercante.png"
+    prompt = "anime style enemy portrait, chibi corrupted smuggler merchant, glitchy trenchcoat, shady dealer, evil gold coins, solid black background, game art"
+    name = "Mercante di Contrabbando"
+
+    [portraits.enemies.elite_strong.capitano]
+    filename = "enemy_capitano.png"
+    prompt = "anime style enemy portrait, chibi corrupted security captain, glitchy tactical armor, evil badge, possessed guard, solid black background, game art"
+    name = "Capitano della Sicurezza"
+
+    [portraits.enemies.elite_strong.artigiano_elfo]
+    filename = "enemy_artigiano_elfo.png"
+    prompt = "anime style enemy portrait, chibi corrupted elf artisan, glitchy craftsman outfit, pointy ears, evil tools, solid black background, game art"
+    name = "Artigiano Elfico Corrotto"
+
+    [portraits.enemies.elite_strong.guerriero_orco]
+    filename = "enemy_guerriero_orco.png"
+    prompt = "anime style enemy portrait, chibi corrupted orc steel warrior, glitchy heavy armor, green skin, massive axe, solid black background, game art"
+    name = "Guerriero Orco d'Acciaio"
+
+    [portraits.enemies.elite_strong.evangelista]
+    filename = "enemy_evangelista.png"
+    prompt = "anime style enemy portrait, chibi chaos evangelist demon, glitchy dark robes, red skin, preaching madness, solid black background, game art"
+    name = "Evangelista del Caos"
+
+[portraits.enemies.noble]
+width = 128
+height = 128
+style = "anime style enemy portrait, chibi corrupted noble, glitch effect, aristocratic menace, solid black background, game art"
+
+    [portraits.enemies.noble.nobile_umano]
+    filename = "enemy_nobile_umano.png"
+    prompt = "anime style enemy portrait, chibi corrupted human noble, glitchy fancy suit, evil monocle, aristocratic villain, solid black background, game art"
+    name = "Nobile Umano Corrotto"
+
+    [portraits.enemies.noble.nobile_elfo]
+    filename = "enemy_nobile_elfo.png"
+    prompt = "anime style enemy portrait, chibi corrupted elf noble, glitchy elegant robes, pointy ears, evil crown, aristocratic villain, solid black background, game art"
+    name = "Nobile Elfo Corrotto"
+
+    [portraits.enemies.noble.barone_orco]
+    filename = "enemy_barone_orco.png"
+    prompt = "anime style enemy portrait, chibi corrupted orc baron, glitchy royal armor, green skin, tusks, evil scepter, solid black background, game art"
+    name = "Barone Orco Corrotto"
+
+    [portraits.enemies.noble.arconte_demone]
+    filename = "enemy_arconte_demone.png"
+    prompt = "anime style enemy portrait, chibi corrupted demon archon, glitchy demonic robes, red skin, horns, evil magic, solid black background, game art"
+    name = "Arconte Demone Corrotto"
+
+[portraits.enemies.apocalyptic]
+width = 128
+height = 128
+style = "anime style enemy portrait, chibi corrupted entity, heavy glitch effect, reality breaking, solid black background, game art"
+
+    [portraits.enemies.apocalyptic.consigliere]
+    filename = "enemy_consigliere.png"
+    prompt = "anime style enemy portrait, chibi corrupted king advisor, glitchy royal robes, whispering evil, shadowy figure, solid black background, game art"
+    name = "Consigliere del Re Corrotto"
+
+    [portraits.enemies.apocalyptic.isekai_hero]
+    filename = "enemy_isekai_hero.png"
+    prompt = "anime style enemy portrait, chibi corrupted isekai hero, glitchy protagonist outfit, broken halo, fallen hero, solid black background, game art"
+    name = "Eroe di un Altro Isekai"
+
+    [portraits.enemies.apocalyptic.architetto]
+    filename = "enemy_architetto.png"
+    prompt = "anime style enemy portrait, chibi reset architect demon, glitchy code fragments, matrix style, reality hacker, solid black background, game art"
+    name = "Architetto del Reset"
+
+    [portraits.enemies.apocalyptic.collezionista]
+    filename = "enemy_collezionista.png"
+    prompt = "anime style enemy portrait, chibi failed builds collector entity, glitchy trophy case, broken game icons, meta villain, solid black background, game art"
+    name = "Collezionista di Build Fallite"
+
+# ============================================================================
+# BOSS - Dimensione maggiore 160x160
+# ============================================================================
+
+[portraits.bosses]
+width = 160
+height = 160
+style = "anime style boss portrait, chibi but imposing, epic aura, glitch corruption, solid black background, game art"
+
+    [portraits.bosses.boss_5]
+    filename = "boss_lupo.png"
+    prompt = "anime style boss portrait, chibi corrupted wolf pack leader, giant dire wolf, glowing red eyes, alpha beast, menacing aura, solid black background, game art"
+    name = "Capobranco Lupo Corrotto"
+    stage = 5
+
+    [portraits.bosses.boss_10]
+    filename = "boss_cavaliere.png"
+    prompt = "anime style boss portrait, chibi corrupted roman knight, gladiator armor, glitchy sword and shield, ancient warrior, solid black background, game art"
+    name = "Cavaliere Romano Corrotto"
+    stage = 10
+
+    [portraits.bosses.boss_15]
+    filename = "boss_bibliotecario.png"
+    prompt = "anime style boss portrait, chibi corrupted elf librarian, floating evil books, magical glasses, arcane knowledge, solid black background, game art"
+    name = "Bibliotecario Elfico Corrotto"
+    stage = 15
+
+    [portraits.bosses.boss_20]
+    filename = "boss_ingegnere.png"
+    prompt = "anime style boss portrait, chibi corrupted orc engineer, mechanical arm, steam power armor, green skin, mad inventor, solid black background, game art"
+    name = "Ingegnere Orco Corrotto"
+    stage = 20
+
+    [portraits.bosses.boss_25]
+    filename = "boss_marchese.png"
+    prompt = "anime style boss portrait, chibi corrupted forest marquis, elf noble with dark crown, nature corruption, evil tree spirits, solid black background, game art"
+    name = "Marchese del Sottobosco Corrotto"
+    stage = 25
+
+    [portraits.bosses.boss_30]
+    filename = "boss_prete.png"
+    prompt = "anime style boss portrait, chibi corrupted return priest, fallen holy man, dark chapel robes, cursed prayers, solid black background, game art"
+    name = "Prete del Ritorno Corrotto"
+    stage = 30
+
+    [portraits.bosses.boss_40]
+    filename = "boss_generale.png"
+    prompt = "anime style boss portrait, chibi chain general demon, massive chains floating, demonic warlord armor, red skin, solid black background, game art"
+    name = "Generale delle Catene"
+    stage = 40
+
+    [portraits.bosses.boss_50]
+    filename = "boss_duca.png"
+    prompt = "anime style boss portrait, chibi ten cycles duke demon, time magic aura, noble demon aristocrat, dimensional rifts, solid black background, game art"
+    name = "Duca dei Dieci Cicli"
+    stage = 50
+
+    [portraits.bosses.boss_60]
+    filename = "boss_comandante.png"
+    prompt = "anime style boss portrait, chibi inverse shields commander orc, mirror shields floating, tactical orc general, solid black background, game art"
+    name = "Comandante degli Scudi Inversi"
+    stage = 60
+
+    [portraits.bosses.boss_75]
+    filename = "boss_regina.png"
+    prompt = "anime style boss portrait, chibi gentle ruins queen elf, beautiful but corrupted, crumbling crown, melancholic evil, solid black background, game art"
+    name = "Regina delle Rovine Gentili"
+    stage = 75
+
+    [portraits.bosses.boss_90]
+    filename = "boss_araldo.png"
+    prompt = "anime style boss portrait, chibi demon king herald, messenger of apocalypse, dark wings, ominous presence, solid black background, game art"
+    name = "Araldo del Re dei Demoni"
+    stage = 90
+
+    [portraits.bosses.boss_100]
+    filename = "boss_kairon.png"
+    prompt = "anime style final boss portrait, chibi Kairon week collector demon king, ultimate villain, crown of broken timelines, reality-warping power, majestic evil, solid black background, game art"
+    name = "Kairon, Collezionista di Settimane"
+    stage = 100
+
+# ============================================================================
+# CATEGORIA 4: SFONDI (backgrounds)
+# Dimensione: 960x540 (full game resolution)
+# ============================================================================
+
+[backgrounds]
+width = 960
+height = 540
+style = "anime style game background, 2D side view, atmospheric, detailed environment"
+
+    [backgrounds.forest]
+    filename = "bg_forest.png"
+    prompt = "anime style game background, dark mystical forest at night, twisted corrupted trees, glowing mushrooms, eerie fog, green and purple lighting, fantasy RPG environment, 2D side view, atmospheric"
+
+    [backgrounds.village]
+    filename = "bg_village.png"
+    prompt = "anime style game background, cozy fantasy village at twilight, medieval shops and houses, lantern lights, cobblestone paths, starry sky, peaceful hub town, 2D aerial view, atmospheric"
+
+    [backgrounds.start]
+    filename = "bg_start.png"
+    prompt = "anime style game background, epic isekai portal scene, swirling dimensional rift, fantasy world beyond, dramatic lighting, magical particles, game title screen background, 2D front view, atmospheric"
+
+# ============================================================================
+# SUMMARY
+# ============================================================================
+# Total assets to generate:
+# - Consumables: 4
+# - UI Icons: 9
+# - Swords: 10
+# - Staves: 10
+# - Bows: 10
+# - Helmets: 10
+# - Bracers: 10
+# - Boots: 10
+# - Base Class Portraits: 3
+# - Subclass Portraits: 9
+# - Advanced Class Portraits: 18
+# - Common Enemies: 5
+# - Elite Light Enemies: 5
+# - Elite Strong Enemies: 5
+# - Noble Enemies: 4
+# - Apocalyptic Enemies: 4
+# - Bosses: 12
+# - Backgrounds: 3
+# ============================================================================
+# TOTAL: 141 assets
+# ============================================================================

@@ -1,0 +1,194 @@
+/* Fantasy RPG Theme */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600&display=swap");
+
+:root{
+  --bg:#0a0d14;
+  --bg-warm:#12100e;
+  --panel:#1a1510;
+  --panel-light:#2a2318;
+  --accent:#d4af37;
+  --accent-glow:#ffd700;
+  --accent-green:#5fa052;
+  --accent-red:#a83232;
+  --accent-blue:#4a7a9e;
+  --text:#e8dcc4;
+  --text-light:#f5ecd7;
+  --muted:#8a7d6a;
+  --border:#3d3426;
+  --border-gold:#8b7355;
+  --danger:#c94a4a;
+  --magic:#9b6dff;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 15% 5%,rgba(212,175,55,0.15),transparent 36%),
+    radial-gradient(circle at 84% 96%,rgba(74,122,158,0.18),transparent 44%),
+    radial-gradient(circle at 50% 120%,rgba(122,90,154,0.12),transparent 34%),
+    linear-gradient(160deg,#080b12 0%,#0d111a 35%,#12100e 70%,#090d15 100%);
+  color:var(--text);
+  font-family:"Crimson Text","Georgia",serif;
+  overflow:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(0,0,0,0.3) 0%,transparent 18%,transparent 82%,rgba(0,0,0,0.38) 100%);
+  z-index:0;
+}
+
+#app-chrome{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:1;
+}
+
+.mist-layer{
+  position:absolute;
+  width:140vmax;
+  height:32vmax;
+  left:-20vmax;
+  border-radius:50%;
+  filter:blur(36px);
+  opacity:.17;
+}
+
+.mist-a{
+  top:-8vmax;
+  background:radial-gradient(circle at 60% 50%,rgba(212,175,55,.35),rgba(212,175,55,0));
+  animation:mistDriftA 20s ease-in-out infinite alternate;
+}
+
+.mist-b{
+  bottom:-10vmax;
+  background:radial-gradient(circle at 40% 50%,rgba(74,122,158,.28),rgba(74,122,158,0));
+  animation:mistDriftB 24s ease-in-out infinite alternate;
+}
+
+#game-container{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100vw;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  margin:0;
+  overflow:hidden;
+  z-index:2;
+  isolation:isolate;
+}
+
+#game-container canvas{
+  display:block;
+  margin:0 auto;
+  position:relative;
+  top:auto;
+  left:auto;
+  transform:none;
+  image-rendering:pixelated;
+  image-rendering:crisp-edges;
+  border-radius:10px;
+  box-shadow:
+    0 0 0 1px rgba(212,175,55,0.18),
+    0 18px 42px rgba(0,0,0,0.62);
+}
+
+#game-container canvas.phaser-canvas{
+  z-index:3;
+  pointer-events:auto;
+}
+
+#game-container canvas.village-3d-canvas{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  z-index:2;
+  pointer-events:none;
+  box-shadow:none;
+}
+
+#boot-overlay{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(circle at 50% 20%,rgba(212,175,55,.1),rgba(0,0,0,.75));
+  backdrop-filter:blur(2px);
+  z-index:4;
+  transition:opacity .35s ease;
+}
+
+#boot-overlay.hidden{
+  opacity:0;
+  pointer-events:none;
+}
+
+.boot-card{
+  width:min(460px,86vw);
+  padding:24px 26px;
+  border:1px solid rgba(212,175,55,.35);
+  border-radius:12px;
+  background:
+    linear-gradient(180deg,rgba(26,21,16,.96),rgba(15,12,8,.96));
+  box-shadow:0 10px 38px rgba(0,0,0,.55);
+}
+
+.boot-title{
+  font-family:"Cinzel","Georgia",serif;
+  font-size:28px;
+  color:#ffd700;
+  text-align:center;
+  letter-spacing:.4px;
+}
+
+.boot-sub{
+  margin-top:8px;
+  text-align:center;
+  color:#a99578;
+  font-size:15px;
+}
+
+.boot-track{
+  margin-top:18px;
+  height:8px;
+  border-radius:999px;
+  background:#211c14;
+  border:1px solid rgba(212,175,55,.28);
+  overflow:hidden;
+}
+
+#boot-fill{
+  width:0%;
+  height:100%;
+  background:linear-gradient(90deg,#22c55e,#4ade80,#d4af37);
+  transition:width .15s linear;
+}
+
+@keyframes mistDriftA{
+  from{transform:translateX(-3vmax) translateY(0)}
+  to{transform:translateX(2vmax) translateY(2vmax)}
+}
+
+@keyframes mistDriftB{
+  from{transform:translateX(1vmax) translateY(-1vmax)}
+  to{transform:translateX(-2vmax) translateY(2vmax)}
+}
+
+@media (max-width: 900px){
+  #game-container canvas{border-radius:0;box-shadow:none}
+  .boot-title{font-size:24px}
+}
