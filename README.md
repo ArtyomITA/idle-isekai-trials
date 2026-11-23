@@ -1,7 +1,9 @@
 # ⚔️ Idle Isekai Trials
 
+Di **Adrian Ciprian Iancu** · [GitHub](https://github.com/ArtyomITA) · [Hugging Face](https://huggingface.co/adriandj3) · [LinkedIn](https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391) · [sito](https://artyomita.github.io/)
+
 > **Reincarnate. Grind. Ascend. Repeat.**
-> Un idle RPG browser-first dove ogni settimana muori, rinasci e devi riconquistare tutto —
+> Un idle RPG browser-first dove ogni settimana muori, rinasci e devi riconquistare tutto,
 > ma ogni corsa lascia un'impronta permanente su chi sei.
 
 ---
@@ -11,7 +13,7 @@
 **Idle Isekai Trials** è un gioco idle/RPG giocabile da browser, costruito senza framework pesanti:
 solo Vanilla JS ES modules + Phaser 3 + Three.js per il villaggio 3D.
 Il giocatore sceglie una razza, parte dal villaggio, manda il personaggio in foresta in combattimento automatico,
-allena le stat, eque+aggipaggia, sblocca classi avanzate, colleziona pet, completa eventi e — quando è pronto — si reincarna
+allena le stat, eque+aggipaggia, sblocca classi avanzate, colleziona pet, completa eventi e, quando è pronto, si reincarna
 per riniziare con bonus permanenti sempre più forti.
 
 ---
@@ -34,7 +36,7 @@ index.html
             └── ForestScene      → combattimento auto a onde
 ```
 
-### State Layer — `GameStore` (singleton globale)
+### State Layer: `GameStore` (singleton globale)
 
 ```
 GameStore
@@ -48,7 +50,7 @@ GameStore
 `GameStore` è l'unica fonte di verità. Ogni scena ci legge/scrive direttamente,
 niente prop drilling, niente bus eventi complessi.
 
-### Data Layer — `src/data/`
+### Data Layer: `src/data/`
 
 | File | Contenuto |
 |------|-----------|
@@ -57,12 +59,12 @@ niente prop drilling, niente bus eventi complessi.
 | `pets.js` | 30+ pet con unlock conditions (level/gold/subclass/eventi) |
 | `gacha.js` | Sistema gacha pet con peso per tier |
 | `guilds.js` | 3 gilde, missioni offline, scelta eventi controllata |
-| `gameEvents.js` | Macro eventi narrativi E01–E16 con unlock semaforo |
+| `gameEvents.js` | Macro eventi narrativi E01-E16 con unlock semaforo |
 | `randomEvents.js` | Trigger random con requirements check |
 | `miniEvents.js` | Flavor events in foresta (weighted random) |
 | `trainingEvents.js` | Interruzioni allenamento con effetti |
 
-### Core Logic — `src/core/`
+### Core Logic: `src/core/`
 
 | File | Responsabilità |
 |------|----------------|
@@ -75,7 +77,7 @@ niente prop drilling, niente bus eventi complessi.
 | `events.js` | Trigger eventi narrativi e random |
 | `saveManager.js` | Export/import save in formato TOML |
 
-### Render Layer — `src/render/`
+### Render Layer: `src/render/`
 
 | File | Responsabilità |
 |------|----------------|
@@ -89,7 +91,7 @@ niente prop drilling, niente bus eventi complessi.
 | `textures.js` | Textures procedurali fallback |
 | `assetLoader.js` | Mapping key texture → file AI-generated |
 
-### Content Pipeline — `tools/`
+### Content Pipeline: `tools/`
 
 ```
 assets/config/village_layout.toml  ←──── edit manuale layout/tema
@@ -103,7 +105,7 @@ src/render/villageLayout.generated.js     (layout compilato)
 src/render/villageAssetMatrix.generated.js (binding asset→zona)
 ```
 
-### AI Asset Pipeline — `generate_assets.py` + `cloud_texture_mcp.py`
+### AI Asset Pipeline: `generate_assets.py` + `cloud_texture_mcp.py`
 
 Genera immagini AI via **Pollinations.ai** (primary, free) con fallback **HuggingFace FLUX.1-schnell**.
 Rimozione sfondo automatica con **rembg**.
@@ -119,14 +121,14 @@ Configurazione prompt in `assets/textures/asset_prompts.toml` e `pet_prompts.tom
 |-------|-----------|---------|
 | Renderer 2D | [Phaser 3](https://phaser.io) | 3.60 (CDN) |
 | Renderer 3D villaggio | [Three.js](https://threejs.org) | ^0.182 |
-| Linguaggio | Vanilla JS ES Modules | — |
+| Linguaggio | Vanilla JS ES Modules |, |
 | Dev server | Node.js HTTP | built-in |
 | E2E / Screenshot | [Playwright](https://playwright.dev) | ^1.47 |
-| Asset AI generation | Pollinations.ai + HuggingFace FLUX.1-schnell | — |
-| Background removal | rembg (Python) | — |
-| Config format | TOML (asset prompts, village layout) | — |
-| Save format | JSON base64 (localStorage) + export TOML | — |
-| MCP server | FastMCP (cloud_texture_mcp.py) | — |
+| Asset AI generation | Pollinations.ai + HuggingFace FLUX.1-schnell |, |
+| Background removal | rembg (Python) |, |
+| Config format | TOML (asset prompts, village layout) |, |
+| Save format | JSON base64 (localStorage) + export TOML |, |
+| MCP server | FastMCP (cloud_texture_mcp.py) |, |
 
 ---
 
@@ -206,11 +208,11 @@ Scegli Razza → Villaggio Hub
     Rebirth → meta bonus permanenti → nuova run più forte
 ```
 
-### Quest finale — *The Apex Run*
-Completare **tutte le classi avanzate** (cross-run), sbloccare tutti gli **eventi E01–E16**,
+### Quest finale: *The Apex Run*
+Completare **tutte le classi avanzate** (cross-run), sbloccare tutti gli **eventi E01-E16**,
 raccogliere tutti i **pet leggendari**, raggiungere lo **stage massimo** con ogni build type,
 e portare a termine un'**Ascensione Suprema** con tutti i meta-bonus al massimo.
-Il gioco non ha un vero "fine" — ma la quest è quella di ottimizzare il ciclo di reincarnazione
+Il gioco non ha un vero "fine", ma la quest è quella di ottimizzare il ciclo di reincarnazione
 fino a rendere ogni run identica a un boss rush da completare in minuti.
 
 ---
@@ -230,7 +232,7 @@ fino a rendere ogni run identica a un boss rush da completare in minuti.
 - [x] Skill Tree a nodi connessi (base → sub → advanced)
 - [x] Guild system con missioni offline
 - [x] Pet shelter con gacha + equip + upgrade
-- [x] Sistema eventi random + guild-controlled (E01–E16 definiti)
+- [x] Sistema eventi random + guild-controlled (E01-E16 definiti)
 - [x] Ascension / Rebirth con meta-bonus cross-run
 - [x] Villaggio 3D Three.js con zone, strade, landmark, hero mesh
 - [x] Content pipeline TOML → JS (village layout, asset catalog 3D)
@@ -238,13 +240,13 @@ fino a rendere ogni run identica a un boss rush da completare in minuti.
 - [x] Character resolver razza/classe → mesh/tint hero coerente
 - [x] Modal manager + input layering su world 3D
 - [x] E2E UI check con Playwright
-- [x] Tutti i 7 bug strutturali (B01–B07) risolti
+- [x] Tutti i 7 bug strutturali (B01-B07) risolti
 
 ### 🔄 In Lavorazione / Spec aperte
 - [ ] Mini-eventi in allenamento (interruzioni narrative con effetti stat)
 - [ ] UI classi/eventi - raffinamento flusso unlock subclass
-- [ ] Bilanciamento curve xp/gold/drop per stage 1–50
-- [ ] Contenuto mid-game (eventi E08–E16 implementazione narrativa)
+- [ ] Bilanciamento curve xp/gold/drop per stage 1-50
+- [ ] Contenuto mid-game (eventi E08-E16 implementazione narrativa)
 - [ ] Pet avanzati (unlock conditions high-tier, bonus passive dettagliati)
 
 ### 🔮 Roadmap futura
@@ -261,7 +263,7 @@ fino a rendere ogni run identica a un boss rush da completare in minuti.
 | Formula | File | Descrizione |
 |---------|------|-------------|
 | `xpToNext(lvl)` | `formulas.js` | `100 × 1.12^(lvl−1)` |
-| `stageBE(stage)` | `formulas.js` | `90 + stage × 40` — soglia drain |
+| `stageBE(stage)` | `formulas.js` | `90 + stage × 40`, soglia drain |
 | `stageEnemyHP(stage, idx)` | `formulas.js` | Scaling HP nemici per wave |
 | `BE = atk×5 + maxHp×0.3 + crit×200` | `player.js` | Battle Efficiency score |
 
@@ -272,4 +274,4 @@ fino a rendere ogni run identica a un boss rush da completare in minuti.
 - **Nessun bundler**: il gioco si serve direttamente con `server.js` come static server ES modules.
 - **Phaser da CDN**: `index.html` carica Phaser 3 via CDN, Three.js via npm.
 - **Asset non in git**: immagini AI e pack Kenney non sono tracciati (vedi `.gitignore`). Rigenerare con `npm run build:content` + `python generate_assets.py`.
-- **Token segreti**: non committare mai `HF_TOKEN` o altri token — usare variabili d'ambiente.
+- **Token segreti**: non committare mai `HF_TOKEN` o altri token, usare variabili d'ambiente.
